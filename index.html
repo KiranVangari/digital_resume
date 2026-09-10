@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiran Vangari | Senior Vibration Specialist & ISO Cat IV Master Analyst</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        steel: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        accent: {
+                            amber: '#d97706',
+                            blue: '#2563eb',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .pro-serif { font-family: 'Playfair Display', serif; }
+        html { scroll-behavior: smooth; }
+        aside::-webkit-scrollbar { width: 4px; }
+        aside::-webkit-scrollbar-track { background: transparent; }
+        aside::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+    </style>
+</head>
+<body class="bg-steel-50 text-slate-800 dark:bg-steel-950 dark:text-slate-200 transition-colors duration-300 antialiased selection:bg-amber-500 selection:text-black min-h-screen flex flex-col">
+
+    <!-- Top Row Header -->
+    <header class="w-full bg-white dark:bg-steel-900 border-b border-slate-200 dark:border-slate-800 px-6 py-4 sticky top-0 z-50 flex items-center justify-between shadow-sm transition-colors duration-300">
+        <div class="flex items-center space-x-4">
+            <img src="Kiran_photo_from LinkedIn.jpg" alt="Kiran Vangari" class="w-12 h-12 rounded-full object-cover border-2 border-amber-500 shadow-md">
+            <div>
+                <h1 class="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white leading-tight">KIRAN VANGARI<span class="hidden">[cite: 1]</span></h1>
+                <p class="text-xs font-mono text-amber-600 dark:text-amber-500 mt-0.5 leading-snug">
+                    Turbomachinery Asset Health Monitoring & Predictive Analytics Expert | ISO Category IV Master Vibration Analyst | AWS Certified Solutions Architect Associate<span class="hidden">[cite: 1]</span>
+                </p>
+            </div>
+        </div>
+        <div class="flex items-center space-x-3">
+            <button id="theme-toggle" aria-label="Toggle theme" class="p-2.5 rounded bg-slate-100 dark:bg-steel-800 hover:ring-1 hover:ring-amber-500 transition-all flex items-center justify-center">
+                <svg id="theme-icon-sun" class="w-5 h-5 hidden dark:block text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                <svg id="theme-icon-moon" class="w-5 h-5 block dark:hidden text-slate-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+            </button>
+            <button id="mobile-menu-btn" class="md:hidden p-2.5 rounded bg-slate-100 dark:bg-steel-800 transition-colors">
+                <svg class="w-5 h-5 text-slate-700 dark:text-slate-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Two-Column Layout Container -->
+    <div class="flex-1 flex flex-col md:flex-row max-w-7xl mx-auto w-full">
+
+        <!-- Left Side Column Navigation -->
+        <aside id="sidebar" class="hidden md:block w-72 bg-white dark:bg-steel-900 border-r border-slate-200 dark:border-slate-800 h-[calc(100vh-5rem)] sticky top-20 overflow-y-auto p-6 z-40 transition-colors duration-300">
+            <div class="text-sm font-bold font-mono uppercase text-slate-500 dark:text-slate-400 mb-5 tracking-widest border-b border-slate-200 dark:border-slate-800 pb-2">PORTFOLIO</div>
+            <nav class="space-y-2 pro-serif text-sm font-semibold tracking-wide">
+                <a href="#snapshot" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">1. Professional Background Snapshot</a>
+                <a href="#career" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">2. Career Summary</a>
+                <a href="#innovations" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">3. Innovations</a>
+                <a href="#predictive-analytics" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">4. Predictive Analytics Development</a>
+                <a href="#vibration-tools" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">5. Interactive Vibration Tools</a>
+                <a href="#publications" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">6. Industry Publications</a>
+                <a href="#certifications" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">7. Professional Certifications</a>
+                <a href="#expertise" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">8. Core Expertise & Tools</a>
+                <a href="#rca" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">9. Root Cause Analysis</a>
+                <a href="#standards" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">10. API & ISO Standards</a>
+                <a href="#achievements" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">11. Other Achievements</a>
+                <a href="#hardware-software" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">12. Hardware & Software Projects</a>
+                <a href="#academics" class="block py-1.5 px-2 rounded hover:bg-amber-500/10 hover:text-amber-600 dark:hover:text-amber-400 transition-colors">13. Academic Qualifications</a>
+            </nav>
+        </aside>
+
+        <!-- Right Side Main Content Area -->
+        <main class="flex-1 p-6 md:p-8 space-y-4 max-w-4xl mx-auto w-full">
+
+            <!-- 1. Professional Background Snapshot -->
+            <section id="snapshot" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">1. Professional Background Snapshot</h2>
+                <div class="space-y-3 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                    <p>Mechanical Engineer with over 18 years of experience in Turbomachinery Asset Health Monitoring (AHM) through vibration diagnostics and condition monitoring, and predictive analytics within the oil & gas and power generation industries.<span class="hidden">[cite: 1]</span></p>
+                    <p>Career focus encompasses supporting the reliability and operational excellence of critical turbomachinery, including gas turbines, steam turbines, generators, compressors (including critical reciprocating units), gear boxes, pumps, expanders, and their associated auxiliary systems.<span class="hidden">[cite: 1]</span> Extensive experience providing both hands-on field support and remote diagnostics through centralized monitoring and asset health management programs.<span class="hidden">[cite: 1]</span></p>
+                    <p>Played key roles throughout tenures at GE Vernova and Baker Hughes in developing advanced diagnostics, multiple predictive analytics, and condition monitoring methodologies for critical turbomachinery asset health monitoring.<span class="hidden">[cite: 1]</span> My innovation efforts have resulted in: 4 USPTO Patent Filings, 1 Patent Publication, and Multiple Trade Secrets.<span class="hidden">[cite: 1]</span></p>
+                    <p>Certified as a Category IV Master Vibration Analyst, the highest level of certification in the vibration analysis field, and have presented technical case studies at industry conferences and events such as ADIPEC, Baker Hughes and Mobius CBM.<span class="hidden">[cite: 1]</span></p>
+                    <p>Expanded expertise into cloud technologies and earned the AWS Certified Solutions Architect - Associate certification, motivated by the growing convergence of industrial asset health monitoring, predictive analytics, AI, and cloud-based Asset Performance Management (APM) platforms.<span class="hidden">[cite: 1]</span></p>
+                    <p>Passionate SME dedicated to helping organizations improve reliability, reduce risk, prevent failures, and unlock actionable insights from industrial data through a combination of domain expertise, analytics, and digital technologies.<span class="hidden">[cite: 1]</span></p>
+                </div>
+            </section>
+
+            <!-- 2. Career Summary -->
+            <section id="career" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-8 text-slate-900 dark:text-white">2. Career Summary</h2>
+                
+                <!-- Section: Baker Hughes -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-bold font-mono text-slate-500 uppercase tracking-wider mb-5 border-b border-slate-200 dark:border-slate-800 pb-2">Bently Nevada (Baker Hughes)<span class="hidden">[cite: 1]</span></h3>
+                    
+                    <div class="space-y-4">
+                        <!-- Role 1 (Current) -->
+                        <details class="group bg-gradient-to-r from-amber-50/50 to-transparent dark:from-amber-900/10 dark:to-transparent rounded border-l-[6px] border-amber-500 border-y border-r border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden relative">
+                            <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-amber-50/50 dark:hover:bg-steel-800/50 transition-colors [&::-webkit-details-marker]:hidden">
+                                <div>
+                                    <div class="flex items-center space-x-3">
+                                        <h4 class="font-bold text-lg text-slate-900 dark:text-white">Senior Remote Monitoring & Diagnostics Specialist<span class="hidden">[cite: 1]</span></h4>
+                                        <span class="px-2 py-0.5 rounded text-[10px] font-bold tracking-wider bg-amber-100 text-amber-700 dark:bg-amber-500/20 dark:text-amber-400 border border-amber-200 dark:border-amber-500/30">CURRENT</span>
+                                    </div>
+                                    <p class="text-sm sm:text-base font-mono text-slate-500 mt-1.5">Dubai, UAE | Nov 2023 - Present<span class="hidden">[cite: 1]</span></p>
+                                </div>
+                                <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:block">-</span>
+                                </div>
+                            </summary>
+                            <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2 text-sm text-slate-600 dark:text-slate-300 bg-white dark:bg-steel-900">
+                                <ul class="list-disc list-outside ml-5 space-y-2 mt-3">
+                                    <li>Acting as the SME leading Remote Monitoring & Diagnostics (RM&D) programs for critical turbomachinery fleets across the oil & gas, LNG, petrochemical, and power generation industries (Azule Energy, BP, Lukoil, Yara, Tihama Power).<span class="hidden">[cite: 1]</span></li>
+                                    <li>Proactively identified and diagnose 50+ high-critical turbomachinery vibration anomalies (unbalance, rubs, fluid-induced instability, ESD, reverse rotation, lube oil varnishing, etc) and instrumentation anomalies annually, enabling early fault detection and preventing unplanned downtime.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Leading troubleshooting and resolution of production-critical turbomachinery issues across compressors, gas turbines, steam turbines, generators, and pumps.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Developed physics-based predictive analytics for turbomachinery condition monitoring, including Reverse Rotation, Electrostatic Discharge (ESD), Lube Oil Varnishing, Axial Instability, and Sensors Crosstalk.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Collaborating with Bently Nevada Data science teams to transition proprietary diagnostics into the Cordant Asset Performance Management platform, utilizing cloud data pipelines and industrial IoT infrastructure to scale predictive analytics deployments.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Mentoring and training RM&D engineers through technical knowledge-sharing sessions and have received multiple customer recognitions, Energize Awards, and leadership commendations for technical excellence, innovation, and customer value delivery.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Developed business growth opportunities exceeding USD 1 million through Asset Health Monitoring, Decision Support Analytics, System 1 enhancements, and training services.<span class="hidden">[cite: 1]</span></li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <!-- Role 2 -->
+                        <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border-l-4 border-slate-300 dark:border-slate-700 border-y border-r border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                            <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900 dark:text-white">Machinery Diagnostics SSA Lead<span class="hidden">[cite: 1]</span></h4>
+                                    <p class="text-sm sm:text-base font-mono text-slate-500 mt-1.5">Abu Dhabi, UAE | Jun 2019 – Oct 2023<span class="hidden">[cite: 1]</span></p>
+                                </div>
+                                <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:block">-</span>
+                                </div>
+                            </summary>
+                            <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2 text-sm text-slate-600 dark:text-slate-300">
+                                <ul class="list-disc list-outside ml-5 space-y-2 mt-3">
+                                    <li>Managed Support Services Agreement (SSA) contracts with multiple customers in UAE (predominantly ADNOC) & Oman with an annual revenue of $2.4 MM.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Secured a 100% renewal of multi-year SSA contracts, including a 4-year $3.7M renewal with ADNOC, by proving ROI through data-driven insights.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Liaised with multiple customers to track the Key Performance Indicators (KPIs) for SSA contracts and drove strong communications both with the customer and internally with the Bently Nevada team.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Conducted job briefings and communicated with service engineers to explain service goals for individual assignments, ensuring quality service execution with timely submission of deliverables.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Performed multiple in-situ balancing (single and two-plane) on critical rotating equipment using System 1 and ADRE vibration data plots.<span class="hidden">[cite: 1]</span> Conducted vibration diagnosis of compressor surge mapping events for high vibration anomalies.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Performed torsional vibration analysis and structural bump tests to identify resonance and natural frequency excitations.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Actively engaged in developing custom rules in the Decision Support tool for vibration anomaly detections.<span class="hidden">[cite: 1]</span></li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Section: GE Power -->
+                <div>
+                    <h3 class="text-xl font-bold font-mono text-slate-500 uppercase tracking-wider mb-5 border-b border-slate-200 dark:border-slate-800 pb-2">GE Power<span class="hidden">[cite: 1]</span></h3>
+                    
+                    <div class="space-y-4">
+                        <!-- Role 3 -->
+                        <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border-l-4 border-slate-300 dark:border-slate-700 border-y border-r border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                            <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900 dark:text-white">Lead Product Service Engineer – GT, ST & Generators<span class="hidden">[cite: 1]</span></h4>
+                                    <p class="text-sm sm:text-base font-mono text-slate-500 mt-1.5">Hyderabad, India | Mar 2014 – Jun 2019<span class="hidden">[cite: 1]</span></p>
+                                </div>
+                                <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:block">-</span>
+                                </div>
+                            </summary>
+                            <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2 text-sm text-slate-600 dark:text-slate-300">
+                                <ul class="list-disc list-outside ml-5 space-y-2 mt-3">
+                                    <li>As an SME, responsible for providing technical resolutions to troubleshoot vibration issues of GE heavy duty gas turbines (B, E, and F-Class Frames), generators, steam turbines, compressors, pumps and other plant rotating equipment.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Performed remote condition monitoring of GE turbomachinery through On-site monitor (OSM) data and responded with urgency to critical vibration anomalies detected in real time.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Performed Single-plane and Multi-plane balance of GE Gas turbines, steam turbines, and generators remotely.<span class="hidden">[cite: 1]</span> Reviewed and approved GT Green Rotor Run-ins.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Guided GE Monitoring & Diagnostics team in Predictive Analytics development and evaluated the analytics results for correctness and enhancement.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Responded to customers and GE field personnel queries on bearing health and vibration, recommended and reviewed bearings inspections and provide guidance on bearing replacement program.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Responsible to lead root cause analysis (RCA) for the rotating equipment events and provide solutions to the equipment reliability problems.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Leveraging the lessons learnt and best practices, I worked on field procedures improvements (TILs) to improve quality and outage productivity and reduce fleet level risk.<span class="hidden">[cite: 1]</span></li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <!-- Role 4 -->
+                        <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border-l-4 border-slate-300 dark:border-slate-700 border-y border-r border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                            <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900 dark:text-white">Technical Advisor - Gas Turbine Mechanical<span class="hidden">[cite: 1]</span></h4>
+                                    <p class="text-sm sm:text-base font-mono text-slate-500 mt-1.5">Gurgaon, India | Mar 2012 – Feb 2014<span class="hidden">[cite: 1]</span></p>
+                                </div>
+                                <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:block">-</span>
+                                </div>
+                            </summary>
+                            <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2 text-sm text-slate-600 dark:text-slate-300">
+                                <ul class="list-disc list-outside ml-5 space-y-2 mt-3">
+                                    <li>Provided on-site technical direction and leadership during GE heavy duty gas turbines (6B, 6FA, 9E, and 9FA) installations, startup, commissioning and maintenance at customer plants.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Fully involved in major inspections including combustion inspection (CI), hot gas path inspection (HGPI), and major inspection (MI).<span class="hidden">[cite: 1]</span> Prepared Daily Outage and Weekly Installation Reports.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Prepared timely and comprehensive technical reports for customer records and a reference for future outages.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Performed several power train shaft alignment activities both laser and dial gage methods as per alignment instructions.<span class="hidden">[cite: 1]</span></li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <!-- Role 5 -->
+                        <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border-l-4 border-slate-300 dark:border-slate-700 border-y border-r border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                            <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                                <div>
+                                    <h4 class="font-bold text-lg text-slate-900 dark:text-white">Design Engineer - Gas Turbine Accessories<span class="hidden">[cite: 1]</span></h4>
+                                    <p class="text-sm sm:text-base font-mono text-slate-500 mt-1.5">Bangalore, India | Jun 2008 – Feb 2012<span class="hidden">[cite: 1]</span></p>
+                                </div>
+                                <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                    <span class="group-open:hidden">+</span>
+                                    <span class="hidden group-open:block">-</span>
+                                </div>
+                            </summary>
+                            <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2 text-sm text-slate-600 dark:text-slate-300">
+                                <ul class="list-disc list-outside ml-5 space-y-2 mt-3">
+                                    <li>Started professional career as accessory systems design engineer.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Well versed with gas turbine accessories systems such as gas fuel, liquid fuel, lube oil, atomizing & purge air systems, and cooling & sealing air system design, their operation, and troubleshooting.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Adept in P&ID creation, preparing accessory systems specification, FMEA, and operational philosophy development.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Sized gas fuel valves (GCV, SRV, and SSOV), liquid fuel stop and bypass valves, purge valves for multiple GE heavy duty gas turbines.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Contributed to multiple new product introduction (NPI) projects.<span class="hidden">[cite: 1]</span></li>
+                                    <li>Coordinated with global teams from the design concept phase of accessory systems, performed hardware sizing based on flow analysis, and led the design through rigorous design reviews.<span class="hidden">[cite: 1]</span></li>
+                                </ul>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Innovations -->
+            <section id="innovations" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-6 text-slate-900 dark:text-white">3. Innovations</h2>
+                
+                <div class="space-y-4">
+                    <!-- Patents -->
+                    <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                        <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Patents<span class="hidden">[cite: 1]</span></h3>
+                            <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                <span class="group-open:hidden">+</span>
+                                <span class="hidden group-open:block">-</span>
+                            </div>
+                        </summary>
+                        <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2">
+                            <ol class="list-decimal list-outside ml-5 space-y-3 mt-3 text-base text-slate-600 dark:text-slate-300">
+                                <li>
+                                    <a href="https://patents.google.com/patent/US20220136404A1/en" target="_blank" class="inline-flex items-center text-amber-600 dark:text-amber-500 font-semibold hover:underline group/link">
+                                        US20220136404A1
+                                        <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    </a>: Gas turbine mass differential determination system and method.<span class="hidden">[cite: 1]</span>
+                                </li>
+                                <li>
+                                    <a href="https://patents.google.com/patent/US20210143762A1/en" target="_blank" class="inline-flex items-center text-amber-600 dark:text-amber-500 font-semibold hover:underline group/link">
+                                        US20210143762A1
+                                        <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    </a>: Detecting rotor anomalies by determining vibration trends during transient speed operation.<span class="hidden">[cite: 1]</span>
+                                </li>
+                                <li>
+                                    <a href="https://patents.google.com/patent/US20180216484A1/en" target="_blank" class="inline-flex items-center text-amber-600 dark:text-amber-500 font-semibold hover:underline group/link">
+                                        US20180216484A1
+                                        <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    </a>: Systems and methods to detect a fluid induced instability condition in a turbomachine.<span class="hidden">[cite: 1]</span>
+                                </li>
+                                <li>
+                                    <a href="https://patents.google.com/patent/US20120192542A1/en" target="_blank" class="inline-flex items-center text-amber-600 dark:text-amber-500 font-semibold hover:underline group/link">
+                                        US20120192542A1
+                                        <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                                    </a>: System for controlling fuel supply for a gas turbine engine.<span class="hidden">[cite: 1]</span>
+                                </li>
+                            </ol>
+                        </div>
+                    </details>
+
+                    <!-- Trade Secrets -->
+                    <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                        <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Trade Secrets<span class="hidden">[cite: 1]</span></h3>
+                            <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                <span class="group-open:hidden">+</span>
+                                <span class="hidden group-open:block">-</span>
+                            </div>
+                        </summary>
+                        <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2">
+                            <ol class="list-decimal list-outside ml-5 space-y-3 mt-3 text-base text-slate-600 dark:text-slate-300">
+                                <li>Diagnostic evaluation of AC synchronous machine to detect presence of thermal sensitivity.<span class="hidden">[cite: 1]</span></li>
+                                <li>Rotor bow prognosis - early warning model based on barring gear hours and purge-speed amplitudes.<span class="hidden">[cite: 1]</span></li>
+                                <li>Digital rotor surface condition compensator.<span class="hidden">[cite: 1]</span></li>
+                                <li>Digital rotor balancing - calculating balance shot based on historical influence coefficients.<span class="hidden">[cite: 1]</span></li>
+                                <li>Rubs detection in turbomachinery using vibration signature.<span class="hidden">[cite: 1]</span></li>
+                                <li>Gas turbine start-up anomaly prognostic.<span class="hidden">[cite: 1]</span></li>
+                                <li>Lube oil varnish detection in fluid film bearings.<span class="hidden">[cite: 1]</span></li>
+                            </ol>
+                        </div>
+                    </details>
+
+                    <!-- Patent Publication -->
+                    <details class="group bg-slate-50 dark:bg-steel-800/50 rounded border border-slate-200 dark:border-slate-700 shadow-sm overflow-hidden">
+                        <summary class="list-none flex justify-between items-center cursor-pointer p-4 hover:bg-slate-100 dark:hover:bg-steel-700/50 transition-colors [&::-webkit-details-marker]:hidden">
+                            <h3 class="font-bold text-lg text-slate-900 dark:text-white">Patent Publication<span class="hidden">[cite: 1]</span></h3>
+                            <div class="text-2xl text-slate-300 dark:text-slate-600 font-mono ml-4 leading-none select-none w-6 text-center transition-colors group-hover:text-slate-400">
+                                <span class="group-open:hidden">+</span>
+                                <span class="hidden group-open:block">-</span>
+                            </div>
+                        </summary>
+                        <div class="p-5 pt-0 border-t border-slate-200 dark:border-slate-700 mt-2">
+                            <ol class="list-decimal list-outside ml-5 space-y-3 mt-3 text-base text-slate-600 dark:text-slate-300">
+                                <li>Patent Publication - GE Docket # 260407: Novel purging methods for multi-fuelled gas turbines.<span class="hidden">[cite: 1]</span></li>
+                            </ol>
+                        </div>
+                    </details>
+                </div>
+            </section>
+
+            <!-- 4. Predictive Analytics Development -->
+            <section id="predictive-analytics" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">4. Anomaly Detection & Analytics Development<span class="hidden">[cite: 1]</span></h2>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mb-5 leading-relaxed">
+                    Developed multiple physics-based analytics to detect anomalies in turbomachinery using Python and BN System 1 Decision Support platform during the tenure with Bently Nevada:<span class="hidden">[cite: 1]</span>
+                </p>
+                <ol class="[counter-reset:analytic-counter] list-none space-y-4 text-sm text-slate-600 dark:text-slate-300">
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Reverse rotation detection:</strong> 
+                        Detects rotor reverse rotation during coast down by extracting real-time speed and precession direction features.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Axial instability vibration:</strong> 
+                        Detects excessive thrust position fluctuations using proximity probes waveform data in rotor thrust bearings.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Electrostatic discharge detection:</strong> 
+                        Detects ESD through the bearing based on statistical features of proximity probes waveform data.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Lube oil Varnishing Detection:</strong> 
+                        Detects saw tooth patterns of the bearing temperature trend using statistical features of the trend in real-time without the need of offline lube oil analysis.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Spurious vibration spikes detection:</strong> 
+                        Detects spikes based on statistical features (Z-score) of orthogonal probe trends, mitigating potential 1001 logic trips.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="relative pl-7 [counter-increment:analytic-counter] before:content-[counter(analytic-counter)'.'] before:absolute before:left-0 before:top-0 before:text-base before:font-bold before:text-slate-900 dark:before:text-white">
+                        <strong class="text-base font-bold text-slate-900 dark:text-white">Cross talk detection:</strong> 
+                        Detects artificial vibration increases caused by proximity probe cross-talk during machine stop conditions.<span class="hidden">[cite: 1]</span>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 5. Interactive Vibration Tools -->
+            <section id="vibration-tools" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">5. Interactive Vibration Tools</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-300 mb-6 leading-relaxed">
+                    Below are the list of interactive vibration tools that I built as my side projects to help the vibration specialists to understand the vibration diagnosis concepts and help in their daily job.
+                </p>
+                
+                <ol class="list-decimal list-outside ml-5 space-y-5 text-sm text-slate-600 dark:text-slate-300">
+                    <li>
+                        <a href="https://kiranvangari.github.io/Signal-Processing-Demonstrator/" target="_blank" class="inline-flex items-start sm:items-center text-amber-600 dark:text-amber-500 font-bold hover:underline group/link text-base leading-tight">
+                            <span>Fundamentals of Signal Processing Applied to Rotating Machinery Diagnostics</span>
+                            <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0 mt-0.5 sm:mt-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <p class="mt-1.5">Engineered a web-based, interactive Signal Processing Demonstrator to bridge abstract DSP theory and practical machinery diagnostics. The tool visually unpacks digital sampling mechanics, enabling reliability engineers to manipulate data acquisition parameters in real time and directly observe their impact on data integrity and troubleshooting accuracy.</p>
+                    </li>
+                    
+                    <li>
+                        <a href="https://kiranvangari.github.io/API-670-Demonstrator/" target="_blank" class="inline-flex items-start sm:items-center text-amber-600 dark:text-amber-500 font-bold hover:underline group/link text-base leading-tight">
+                            <span>API 670 VMS Demonstrator</span>
+                            <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0 mt-0.5 sm:mt-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <p class="mt-1.5">Architected a suite of interactive, serverless web demonstrators using Python to simulate API 670 Vibration Monitoring System module and ISO 20816-1 Rotordynamic diagnostics.</p>
+                    </li>
+                    
+                    <li>
+                        <div class="inline-flex items-center text-slate-900 dark:text-white font-bold text-base leading-tight">
+                            RotorBalancePro – Android App 
+                            <span class="text-[10px] font-mono text-slate-500 dark:text-slate-400 ml-2.5 border border-slate-300 dark:border-slate-700 bg-slate-100 dark:bg-steel-800 px-1.5 py-0.5 rounded tracking-wide">LINK: TBD</span>
+                        </div>
+                        <p class="mt-1.5">Conceptualized and developed an Android application for single-plane in-situ rotor balancing. Translated the single balancing methodology and the mathematics involved into structured software architecture, delivering a field-ready tool featuring automated Word document reporting, polar plots visualizations, and integrated photographic documentation for vibration specialists.</p>
+                    </li>
+                    
+                    <li>
+                        <a href="https://api617-rotordynamics-demonstrator.onrender.com/" target="_blank" class="inline-flex items-start sm:items-center text-amber-600 dark:text-amber-500 font-bold hover:underline group/link text-base leading-tight">
+                            <span>API 617 – Rotordynamics demonstrator</span>
+                            <svg class="w-5 h-5 ml-2 opacity-70 group-hover/link:opacity-100 transition-opacity flex-shrink-0 mt-0.5 sm:mt-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                        </a>
+                        <p class="mt-1.5">Developed an interactive Python/Dash web application to dynamically calculate and visualize API 617 Operating Speed Separation Margin compliance, Log Decrement for stability, and Torsional Interference Campbell diagram.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 6. Industry Publications -->
+            <section id="publications" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">6. Publications & Conference Case Studies<span class="hidden">[cite: 1]</span></h2>
+                <div class="space-y-3 text-sm">
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="font-mono text-xs text-blue-600 dark:text-blue-400 font-bold block mb-1">ADIPEC (Nov 2025)<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Syngas Compressor High Vibration Diagnosis and Resolution<span class="hidden">[cite: 1]</span></h3>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="font-mono text-xs text-amber-600 dark:text-amber-400 font-bold block mb-1">Bently Nevada (Apr 2020)<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Process compressor journal bearing damage detection through vibration data<span class="hidden">[cite: 1]</span></h3>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="font-mono text-xs text-blue-600 dark:text-blue-400 font-bold block mb-1">Mobius CBM Conference Europe (May 2019)<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Load gear high vibration trip due to steam valve anomaly in gas turbine<span class="hidden">[cite: 1]</span></h3>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="font-mono text-xs text-slate-500 font-bold block mb-1">Internal Confidential Case Studies<span class="hidden">[cite: 1]</span></span>
+                        <p class="text-xs text-slate-600 dark:text-slate-300">There are multiple other customer success stories published internally in Bently Nevada and the details are not shared here due to the confidentiality nature of the case studies as they contain the customer asset details.<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 7. Professional Certifications -->
+            <section id="certifications" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">7. Certifications / Trainings<span class="hidden">[cite: 1]</span></h2>
+                <ul class="space-y-2.5 text-xs font-mono">
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>ISO 18436 Vibration Analyst - Category-IV</strong> (Mobius Institute - Expiry July-2031 | Cert No.: M-146435-01)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-amber-600 dark:text-amber-500 font-bold ml-2">ACTIVE</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>AWS Solutions Architect Associate</strong> (AWS - Expiry July-2029)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-blue-600 dark:text-blue-500 font-bold ml-2">ACTIVE</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>Machinery Vibration Diagnostics Level-1</strong> (Bently Nevada - 2023)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">CERTIFIED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>Reciprocating Compressor Machinery Diagnostics Level-1</strong> (Bently Nevada - 2024)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">CERTIFIED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>System-1 Evo Decision Support Analytics Level-2</strong> (Bently Nevada - 2020)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-amber-600 dark:text-amber-500 font-bold ml-2">CERTIFIED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>BN 3500, System & Instrumentation (FEP)</strong> (Bently Nevada - 2020)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">CERTIFIED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>Advanced Machinery Diagnostics</strong> (Bently Nevada - 2016)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">CERTIFIED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>Introduction to Data Analytics</strong> (IBM - Dec-2025)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">COMPLETED</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex justify-between items-center">
+                        <div><strong>Technical Advisor - Gas Turbine Mechanical</strong> (GE Energy Learning Center, New York, USA - Mar 2012 - Aug 2012)<span class="hidden">[cite: 1]</span></div>
+                        <span class="text-slate-500 font-bold ml-2">COMPLETED</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 8. Core Expertise & Tools -->
+            <section id="expertise" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">8. Core Expertise & Tools<span class="hidden">[cite: 1]</span></h2>
+                <div class="space-y-3 text-xs font-mono text-slate-600 dark:text-slate-300">
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-amber-600 dark:text-amber-500 block mb-1 text-sm">APM, Vibration Diagnostics Software & tools:<span class="hidden">[cite: 1]</span></strong>
+                        Cordant Asset Performance Management, System-1 Classic & Evo, System-1 Evo Decision Support, ADRE 408DSPi, Bently Nevada Scout, Bently balance, Bently Nevada 3500 software.<span class="hidden">[cite: 1]</span>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-blue-600 dark:text-blue-500 block mb-1 text-sm">Field Operations:<span class="hidden">[cite: 1]</span></strong>
+                        Single & Multi-plane in-situ balancing of critical turbomachinery, Bump test, Field alignment, Compressor Surge mapping, GT Green Rotor Run-In, Factory Acceptance Test, Root cause analysis (RCA).<span class="hidden">[cite: 1]</span>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-amber-600 dark:text-amber-500 block mb-1 text-sm">Cloud & Digital:<span class="hidden">[cite: 1]</span></strong>
+                        AWS Cloud Solutions Architecture, Python, Excel VBA.<span class="hidden">[cite: 1]</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Root Cause Analysis -->
+            <section id="rca" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">9. Root Cause Analyses (RCA)<span class="hidden">[cite: 1]</span></h2>
+                <div class="space-y-3 text-sm">
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <h3 class="font-bold text-base text-amber-600 dark:text-amber-500">Frame 9E Bearing #3 Damage<span class="hidden">[cite: 1]</span></h3>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">Led RCA on repeated tilt pad bearing damage resulting from improper alignment spec between GT and Generator.<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <h3 class="font-bold text-base text-blue-600 dark:text-blue-500">Frame 7EA Aft Compressor Rabbet Damage<span class="hidden">[cite: 1]</span></h3>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">Led RCA on multiple crack events in the compressor aft shaft rabbet traced to edge contact stress from misalignment.<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Industry Standards Knowledge -->
+            <section id="standards" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">10. API & ISO Standards<span class="hidden">[cite: 1]</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-3 font-mono text-xs">
+                    <div class="p-3.5 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-amber-600 dark:text-amber-500 block mb-1">API-670<span class="hidden">[cite: 1]</span></strong>
+                        <span class="text-slate-600 dark:text-slate-300 text-[11px]">Machinery protection system<span class="hidden">[cite: 1]</span></span>
+                    </div>
+                    <div class="p-3.5 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-blue-600 dark:text-blue-500 block mb-1">ISO-20816-Part-1 through 4<span class="hidden">[cite: 1]</span></strong>
+                        <span class="text-slate-600 dark:text-slate-300 text-[11px]">Mechanical vibration - Measurement and evaluation of machine vibration<span class="hidden">[cite: 1]</span></span>
+                    </div>
+                    <div class="p-3.5 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <strong class="text-amber-600 dark:text-amber-500 block mb-1">ISO-10817-Part-1<span class="hidden">[cite: 1]</span></strong>
+                        <span class="text-slate-600 dark:text-slate-300 text-[11px]">Relative and absolute sensing of radial vibration<span class="hidden">[cite: 1]</span></span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Other Achievements -->
+            <section id="achievements" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">11. Other Achievements<span class="hidden">[cite: 1]</span></h2>
+                <ul class="space-y-2.5 text-xs font-mono text-slate-600 dark:text-slate-300">
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        🏆 Global winner of the <strong class="text-amber-600 dark:text-amber-500">"GE Power Apps and Analytics Challenge-2017"</strong> for Gas Turbine Exhaust Pressure Spike Detection analytic, estimated savings $2.2M per annum.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        ⚙️ SME of "GTPlot" desktop tool development.<span class="hidden">[cite: 1]</span> The tool plots ADRE 408 like static data plots using remote vibration data from OSM of GE Power monitored gas turbines.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        📊 Developed a productivity enhancement tool using Excel VBA to find compromised balance shot location for GT Thermal transient and steady state balance levels.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        📈 Six Sigma - Green belt certified.<span class="hidden">[cite: 1]</span>
+                    </li>
+                    <li class="p-3 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        🎓 Achieved All India 40th rank in GATE-2006 exam with 99.82 percentile.<span class="hidden">[cite: 1]</span>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- 12. Hardware & Software Projects -->
+            <section id="hardware-software" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">12. Hardware & Software Projects</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Project Card 1 -->
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] font-mono text-amber-600 dark:text-amber-500 font-bold uppercase tracking-widest block mb-1">Microcontroller Prototype</span>
+                            <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Arduino I2C Speed Tracker</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 mb-3">Designed and constructed hardware integrations for an Arduino-based speed tracking system.</p>
+                        </div>
+                    </div>
+                    <!-- Project Card 2 -->
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex flex-col justify-between">
+                        <div>
+                            <span class="text-[10px] font-mono text-blue-600 dark:text-blue-500 font-bold uppercase tracking-widest block mb-1">Software Architecture</span>
+                            <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Python Scripts & PWA Blueprints</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 mb-3">Programmed Python tools utilizing BeautifulSoup for web scraping and modeled Progressive Web App architecture.</p>
+                        </div>
+                    </div>
+                    <!-- Project Card 3 -->
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700 flex flex-col justify-between sm:col-span-2">
+                        <div>
+                            <span class="text-[10px] font-mono text-amber-600 dark:text-amber-500 font-bold uppercase tracking-widest block mb-1">Space Technology R&D</span>
+                            <h3 class="font-bold text-base text-slate-900 dark:text-white mb-2">Reaction Wheel ECSA Monitoring</h3>
+                            <p class="text-xs text-slate-600 dark:text-slate-300 mb-3">Researched advanced Electrical Current Signature Analysis (ECSA) techniques for predicting satellite reaction wheel assemblies health and degradation.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 13. Academic Qualifications -->
+            <section id="academics" class="bg-white dark:bg-steel-900 p-6 rounded border border-slate-300 dark:border-slate-800 shadow-sm scroll-mt-24 transition-colors duration-300">
+                <h2 class="text-xl font-bold mb-4 text-slate-900 dark:text-white">13. Academic Qualifications<span class="hidden">[cite: 1]</span></h2>
+                <div class="space-y-3 text-sm font-mono">
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="text-amber-600 dark:text-amber-500 text-xs block mb-0.5">2006 - 2008<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Master of Technology - Mechanical Engineering<span class="hidden">[cite: 1]</span></h3>
+                        <p class="text-xs text-slate-500 mt-1">Indian Institute of Technology (IIT) - Madras | CGPA: 8.4/10<span class="hidden">[cite: 1]</span></p>
+                        <p class="text-xs text-slate-600 dark:text-slate-300 mt-1.5">Thesis: Estimation of Engine Parameters based on Cylinder Pressure Data using Artificial Neural Networks<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="text-blue-600 dark:text-blue-500 text-xs block mb-0.5">2003 - 2006<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Bachelor of Technology - Mechanical Engineering<span class="hidden">[cite: 1]</span></h3>
+                        <p class="text-xs text-slate-500 mt-1">JNTU - Hyderabad | 82%<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                    <div class="p-4 rounded bg-slate-50 dark:bg-steel-800/50 border border-slate-200 dark:border-slate-700">
+                        <span class="text-amber-600 dark:text-amber-500 text-xs block mb-0.5">2000 - 2003<span class="hidden">[cite: 1]</span></span>
+                        <h3 class="font-bold text-base">Diploma in Mechanical Engineering<span class="hidden">[cite: 1]</span></h3>
+                        <p class="text-xs text-slate-500 mt-1">Government Polytechnic - Warangal | 76%<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer Section -->
+            <footer class="bg-white dark:bg-steel-900 border border-slate-300 dark:border-slate-800 rounded p-6 font-mono text-xs space-y-3 mt-8 transition-colors duration-300">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+                    <div>
+                        <span class="font-bold text-sm text-slate-900 dark:text-white">KIRAN VANGARI<span class="hidden">[cite: 1]</span></span>
+                        <p class="text-slate-500 mt-0.5">Turbomachinery Asset Health Monitoring & Predictive Analytics Expert<span class="hidden">[cite: 1]</span></p>
+                    </div>
+                    <div class="flex items-center space-x-6 text-slate-600 dark:text-slate-400">
+                        <a href="https://linkedin.com/in/kiranvangari" target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition-colors">LinkedIn<span class="hidden">[cite: 1]</span></a>
+                        <a href="https://github.com/KiranVangari" target="_blank" rel="noopener noreferrer" class="hover:text-amber-500 transition-colors">GitHub<span class="hidden">[cite: 1]</span></a>
+                        <a href="mailto:kiranvangari.02@gmail.com" class="hover:text-amber-500 transition-colors">Email<span class="hidden">[cite: 1]</span></a>
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row justify-between text-slate-500 text-[11px]">
+                    <span class="mb-2 sm:mb-0">Location: Dubai, UAE | DOB: 1983 | Nationality: India<span class="hidden">[cite: 1]</span></span>
+                    <span>© 2026 Kiran Vangari. 100% Static Web Architecture Ready.</span>
+                </div>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- Client-Side JavaScript -->
+    <script>
+        // Theme Toggle Logic with localStorage persistence (Default: Dark Mode)
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const htmlElement = document.documentElement;
+
+        // Ensure Dark Mode is Default unless explicitly set to Light
+        if (localStorage.getItem('theme') === 'light') {
+            htmlElement.classList.remove('dark');
+        } else {
+            htmlElement.classList.add('dark'); // Forces default dark mode
+        }
+
+        themeToggleBtn.addEventListener('click', () => {
+            if (htmlElement.classList.contains('dark')) {
+                htmlElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+            } else {
+                htmlElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+            }
+        });
+
+        // Mobile Sidebar Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const sidebar = document.getElementById('sidebar');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            sidebar.classList.toggle('hidden');
+            sidebar.classList.toggle('fixed');
+            sidebar.classList.toggle('inset-0');
+            sidebar.classList.toggle('z-50');
+            sidebar.classList.toggle('w-full');
+            sidebar.classList.toggle('h-screen');
+        });
+    </script>
+</body>
+</html>
